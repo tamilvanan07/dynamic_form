@@ -1,0 +1,100 @@
+
+
+{
+
+  "options": [
+    {
+      "formType" : "bussiness",
+      "title" : "Bussiness",
+      "ID": "2"
+    },
+    {
+      "formType" : "Personal",
+      "title" : "Personal",
+      "ID": "1"
+    }
+  ],
+
+  "formula": {
+    "business": "(TOTAL PROFIT + TOTAL ASSET) - (EXPENDITURE)",
+    "Personal": "(TOTAL SALARY - DEDUCTION) - (EXPENDITURE)"
+  },
+
+  "forms" : [
+
+    {
+      "ID": "0",
+      "controller" : "DROPDOWN",
+      "type" : "DROPDOWN",
+      "label" : "Select Salary Type",
+      "isMandotory" : true,
+      "option" : [
+        "BUSINESS",
+        "PERSONAL"
+      ]
+    },
+    {
+      "ID": "1",
+      "controller" : "TEXTFIELD",
+      "type" : "text",
+      "label" : "First Name",
+      "isMandotory" : true,
+      "maxLength" : 10
+    },
+    {
+      "ID": "1",
+      "controller" : "TEXTFIELD",
+      "type" : "number",
+      "label" : "Total Salary",
+      "key" : "TOTAL SALARY",
+      "isMandotory" : true,
+      "maxLength" : 20
+    },
+    {
+      "ID": "1",
+      "controller" : "TEXTFIELD",
+      "type" : "number",
+      "label" : "Deduction in Salary",
+      "key" : "DEDUCTION",
+      "isMandotory" : true,
+      "maxLength" : 20
+    },
+    {
+      "ID": "1",
+      "controller" : "TEXTFIELD",
+      "type" : "number",
+      "label" : "Expenditure",
+      "key" : "EXPENDITURE",
+      "isMandotory" : true,
+      "maxLength" : 20
+    },
+    {
+      "ID": "2",
+      "controller" : "TEXTFIELD",
+      "type" : "number",
+      "label" : "Total Profit from the company",
+      "isMandotory" : true,
+      "key" : "TOTAL PROFIT",
+      "maxLength" : 20
+    },
+    {
+      "ID": "2",
+      "controller" : "TEXTFIELD",
+      "type" : "number",
+      "label" : "Total Assets Income",
+      "key" : "TOTAL ASSETS",
+      "isMandotory" : true,
+      "maxLength" : 20
+    },
+    {
+      "ID": "2",
+      "controller" : "TEXTFIELD",
+      "type" : "number",
+      "label" : "Your Expenditure",
+      "key" : "EXPENDITURE",
+      "isMandotory" : true,
+      "maxLength" : 20
+    }
+  ]
+
+}
